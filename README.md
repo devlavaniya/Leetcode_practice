@@ -338,6 +338,7 @@
 | [0197-rising-temperature](https://github.com/devlavaniya/Leetcode_practice/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/devlavaniya/Leetcode_practice/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/devlavaniya/Leetcode_practice/tree/master/0607-sales-person) |
+| [0610-triangle-judgement](https://github.com/devlavaniya/Leetcode_practice/tree/master/0610-triangle-judgement) |
 | [1075-project-employees-i](https://github.com/devlavaniya/Leetcode_practice/tree/master/1075-project-employees-i) |
 | [1407-top-travellers](https://github.com/devlavaniya/Leetcode_practice/tree/master/1407-top-travellers) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/devlavaniya/Leetcode_practice/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
